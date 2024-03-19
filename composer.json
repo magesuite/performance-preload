@@ -1,0 +1,14 @@
+{
+    "name": "creativestyle/magesuite-performance-preload",
+    "description": "Extension implements plugin that injects original collection into product entities returned by it for use in lazy-preloading by other modules",
+    "license": "OSL-3.0",
+    "type": "magento2-module",
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MageSuite\\PerformancePreload\\": ""
+        }
+    }
+}
